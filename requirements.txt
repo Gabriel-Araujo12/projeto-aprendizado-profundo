@@ -1,0 +1,7 @@
+ultralytics
+gradio
+pandas
+matplotlib
+pillow<13.0
+pillow-heif
+ipykernel

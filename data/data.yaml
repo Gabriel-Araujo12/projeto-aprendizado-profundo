@@ -1,0 +1,8 @@
+path: C:\Users\gabri\Downloads\projeto-aprendizado-profundo\data
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: Antracnose
+  1: Mancha foliar
+  2: Oídio
