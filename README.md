@@ -9,6 +9,7 @@
 * Allef Vinicius de Souza Lima (20180069714)
 * Bruno Araújo da Mata (20240023188)
 * Gabriel Araújo Ribeiro (20240022019)
+* Luís Henrique Melo Scalabrin (20220040388)
 
 ## Descrição do Projeto
 <div align="justify">
